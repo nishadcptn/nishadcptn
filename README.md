@@ -1,4 +1,4 @@
-<img align="left" width="200" height="200" alt="dhhruv" src="https://user-images.githubusercontent.com/72680045/103229550-485e7900-4959-11eb-95d2-41cdbc444ec0.png" />
+
 
 ### Hello World! This is [Nishad CP](https://nishadcptn.github.io/) 👋
 
@@ -26,14 +26,7 @@ I have a Bachelor's degree in Computer Science from the University of Calicut, w
 <br>
 
 
-### Connect with me 👋
 
-[<img align="left" alt="codeSTACKr | LinkedIn" width="35px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />](https://www.linkedin.com/in/nishad-cp-9164911b8/)
-[<img align="left" alt="codeSTACKr | Instagram" width="35px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />](https://www.instagram.com/_lefty_._/)
-[<img align="left" alt="codeSTACKr | Gmail" width="35px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />](mailto:cpnishadtn@gmail.com)
-
-<br>
-<br>
 
 <img align="left" src="https://github-readme-stats.vercel.app/api?username=nishadcptn&theme=dark&cache_seconds=1800&show_icons=true&count_private=true" alt="dhhruv" width="60%" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishadcptn&langs_count=7&show_icons=true&count_private=true&cache_seconds=1800&layout=compact&hide_border=true&theme=dark" alt="dhhruv" width="37%" />
