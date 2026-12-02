@@ -23,13 +23,6 @@ I have a Bachelor's degree in Computer Science from the University of Calicut, w
 - 💬 Always willing to offer assistance and guidance on any relevant topics.
 - 📫 Contact me via my [linkedin](https://www.linkedin.com/in/nishad-cp-9164911b8/).
 
-<br>
-
-
-
-
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=nishadcptn&theme=dark&cache_seconds=1800&show_icons=true&count_private=true" alt="dhhruv" width="60%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishadcptn&langs_count=7&show_icons=true&count_private=true&cache_seconds=1800&layout=compact&hide_border=true&theme=dark" alt="dhhruv" width="37%" />
 
 <br>
 <br>
